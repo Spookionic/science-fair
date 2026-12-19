@@ -64,7 +64,6 @@ while logged_in is False:
                                                  (Signup_Password_Choice + SecretKey).encode("utf-8"), 
                                                  Salt, 
                                                  600000).hex()
-           Password = Salt.hex() + ":" + Hashed_Password
            ACCOUNT_DATA[Username] = {
                "salt": Salt,
                "hashed_password": Hashed_Password
